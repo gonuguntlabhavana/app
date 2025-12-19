@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Lumina AI",
+  "description": "A friendly, emoji-loving chatbot named Lumina that provides accurate answers in simple English and can generate or analyze images.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
